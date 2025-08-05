@@ -1,0 +1,141 @@
+=== AA Four Mockups FIXED COUNTER VERSION ===
+⏰ Script started at: Tue Aug 05 2025 13:48:24 GMT-0500
+🚀 === PROCESSING FILE 1/4: AA-Product-Image-1-Roll-FINAL.psd ===
+🎯 === STARTING PSD PROCESSING: /c/Users/plome/testing%20AA/AA-Product-Image-1-Roll-FINAL.psd ===
+🧹 Performing cleanup...
+📂 Opening PSD: /c/Users/plome/testing%20AA/AA-Product-Image-1-Roll-FINAL.psd
+✅ Successfully opened: AA-Product-Image-1-Roll-FINAL.psd
+🎯 Found 1 target smart object(s): Print
+🔍 Using standard logic for ALL files (including Counter)
+🔄 Processing layer 1/1
+🔧 Standard tile replacement for layer: Print
+🔹 Editing standard smart object: Print.psb
+📊 Smart object canvas: 1024x1024 px
+📊 Smart object layers: 1
+⚠️ Could not clear existing content: Error: General Photoshop error occurred. This functionality may not be available in this version of Photoshop.
+- The command "Delete" is not currently available.
+📂 Opening tile file: C:\Users\plome\testing AA\input_tile.png
+📊 Tile canvas: 4267x4267 px
+📋 Copied tile to clipboard
+📥 Pasting tile into smart object...
+✅ Pasted new tile successfully
+📏 Resizing from 4267x4267 to fit 1024x1024
+✅ Resized and positioned tile
+🟢 Flattened smart object before saving.
+💾 Smart object saved successfully
+🔒 Smart object closed successfully
+✅ Returned to parent PSD: AA-Product-Image-1-Roll-FINAL.psd
+✅ Smart object update completed: Print.psb
+✅ Confirmed focus on main document: AA-Product-Image-1-Roll-FINAL.psd
+📤 Starting export to: /c/Users/plome/testing%20AA/Output/1-Roll.png
+💾 ✅ Successfully exported: /c/Users/plome/testing%20AA/Output/1-Roll.png
+🔒 Document closed: AA-Product-Image-1-Roll-FINAL.psd
+🎯 === COMPLETED PSD PROCESSING: AA-Product-Image-1-Roll-FINAL.psd ===
+✅ Successfully processed: AA-Product-Image-1-Roll-FINAL.psd
+⏱️ Waiting 1 second before next file...
+🧹 Performing cleanup...
+🚀 === PROCESSING FILE 2/4: AA-Product-Image-Counter-FINAL.psd ===
+🎯 === STARTING PSD PROCESSING: /c/Users/plome/testing%20AA/AA-Product-Image-Counter-FINAL.psd ===
+🧹 Performing cleanup...
+📂 Opening PSD: /c/Users/plome/testing%20AA/AA-Product-Image-Counter-FINAL.psd
+✅ Successfully opened: AA-Product-Image-Counter-FINAL.psd
+🎯 Found 1 target smart object(s): Change here Print
+🔍 Using standard logic for ALL files (including Counter)
+🔄 Processing layer 1/1
+🔧 Standard tile replacement for layer: Change here Print
+🔹 Editing standard smart object: Print.psb
+📊 Smart object canvas: 1024x1024 px
+📊 Smart object layers: 2
+⚠️ Could not clear existing content: Error: General Photoshop error occurred. This functionality may not be available in this version of Photoshop.
+- The command "Delete" is not currently available.
+📂 Opening tile file: C:\Users\plome\testing AA\input_tile.png
+📊 Tile canvas: 4267x4267 px
+📋 Copied tile to clipboard
+📥 Pasting tile into smart object...
+✅ Pasted new tile successfully
+📏 Resizing from 4267x4267 to fit 1024x1024
+✅ Resized and positioned tile
+🟢 Flattened smart object before saving.
+💾 Smart object saved successfully
+🔒 Smart object closed successfully
+✅ Returned to parent PSD: AA-Product-Image-Counter-FINAL.psd
+✅ Smart object update completed: Print.psb
+✅ Confirmed focus on main document: AA-Product-Image-Counter-FINAL.psd
+📤 Starting export to: /c/Users/plome/testing%20AA/Output/Counter.png
+💾 ✅ Successfully exported: /c/Users/plome/testing%20AA/Output/Counter.png
+🔒 Document closed: AA-Product-Image-Counter-FINAL.psd
+🎯 === COMPLETED PSD PROCESSING: AA-Product-Image-Counter-FINAL.psd ===
+✅ Successfully processed: AA-Product-Image-Counter-FINAL.psd
+⏱️ Waiting 1 second before next file...
+🧹 Performing cleanup...
+🚀 === PROCESSING FILE 3/4: AA-Product-Image-Woman-FINAL.psd ===
+🎯 === STARTING PSD PROCESSING: /c/Users/plome/testing%20AA/AA-Product-Image-Woman-FINAL.psd ===
+🧹 Performing cleanup...
+📂 Opening PSD: /c/Users/plome/testing%20AA/AA-Product-Image-Woman-FINAL.psd
+✅ Successfully opened: AA-Product-Image-Woman-FINAL.psd
+🎯 Found 1 target smart object(s): Change here
+🔍 Using standard logic for ALL files (including Counter)
+🔄 Processing layer 1/1
+🔧 Standard tile replacement for layer: Change here
+🔹 Editing standard smart object: Print.psb
+📊 Smart object canvas: 1024x1024 px
+📊 Smart object layers: 1
+🧹 Cleared existing smart object content
+📂 Opening tile file: C:\Users\plome\testing AA\input_tile.png
+📊 Tile canvas: 4267x4267 px
+📋 Copied tile to clipboard
+📥 Pasting tile into smart object...
+✅ Pasted new tile successfully
+📏 Resizing from 4267x4267 to fit 1024x1024
+✅ Resized and positioned tile
+🟢 Flattened smart object before saving.
+💾 Smart object saved successfully
+🔒 Smart object closed successfully
+✅ Returned to parent PSD: AA-Product-Image-Woman-FINAL.psd
+✅ Smart object update completed: Print.psb
+✅ Confirmed focus on main document: AA-Product-Image-Woman-FINAL.psd
+📤 Starting export to: /c/Users/plome/testing%20AA/Output/Woman.png
+💾 ✅ Successfully exported: /c/Users/plome/testing%20AA/Output/Woman.png
+🔒 Document closed: AA-Product-Image-Woman-FINAL.psd
+🎯 === COMPLETED PSD PROCESSING: AA-Product-Image-Woman-FINAL.psd ===
+✅ Successfully processed: AA-Product-Image-Woman-FINAL.psd
+⏱️ Waiting 1 second before next file...
+🧹 Performing cleanup...
+🚀 === PROCESSING FILE 4/4: AA-Product-Image-4-Rolls-FINAL.psd ===
+🎯 === STARTING PSD PROCESSING: /c/Users/plome/testing%20AA/AA-Product-Image-4-Rolls-FINAL.psd ===
+🧹 Performing cleanup...
+📂 Opening PSD: /c/Users/plome/testing%20AA/AA-Product-Image-4-Rolls-FINAL.psd
+✅ Successfully opened: AA-Product-Image-4-Rolls-FINAL.psd
+🎯 Found 1 target smart object(s): Change print here
+🔍 Using standard logic for ALL files (including Counter)
+🔄 Processing layer 1/1
+🔧 Standard tile replacement for layer: Change print here
+🔹 Editing standard smart object: print.psb
+📊 Smart object canvas: 1024x1024 px
+📊 Smart object layers: 1
+⚠️ Could not clear existing content: Error: General Photoshop error occurred. This functionality may not be available in this version of Photoshop.
+- The command "Delete" is not currently available.
+📂 Opening tile file: C:\Users\plome\testing AA\input_tile.png
+📊 Tile canvas: 4267x4267 px
+📋 Copied tile to clipboard
+📥 Pasting tile into smart object...
+✅ Pasted new tile successfully
+📏 Resizing from 4267x4267 to fit 1024x1024
+✅ Resized and positioned tile
+🟢 Flattened smart object before saving.
+💾 Smart object saved successfully
+🔒 Smart object closed successfully
+✅ Returned to parent PSD: AA-Product-Image-4-Rolls-FINAL.psd
+✅ Smart object update completed: print.psb
+✅ Confirmed focus on main document: AA-Product-Image-4-Rolls-FINAL.psd
+📤 Starting export to: /c/Users/plome/testing%20AA/Output/4-Rolls.png
+💾 ✅ Successfully exported: /c/Users/plome/testing%20AA/Output/4-Rolls.png
+🔒 Document closed: AA-Product-Image-4-Rolls-FINAL.psd
+🎯 === COMPLETED PSD PROCESSING: AA-Product-Image-4-Rolls-FINAL.psd ===
+✅ Successfully processed: AA-Product-Image-4-Rolls-FINAL.psd
+📊 === FINAL RESULTS ===
+✅ Successfully processed: 4/4 files
+⏰ Script completed at: Tue Aug 05 2025 13:49:02 GMT-0500
+🧹 Performing cleanup...
+=== Script Completed ===
+📄 Script completed successfully - Ready for Photoshop to close

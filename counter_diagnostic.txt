@@ -1,0 +1,72 @@
+=== COUNTER PSD vs WORKING PSD COMPARISON ===
+⏰ Analysis started at: Tue Aug 05 2025 13:32:13 GMT-0500
+
+🔍 === PARENT PSD STRUCTURE: Counter PSD ===
+📊 Canvas: 1024x1024 px
+📊 Total Layers: 3
+   Layer 1: 'Aspen-3 Size Guide' (LayerKind.SMARTOBJECT)
+      Visible: false, Opacity: 100%
+      Size: 1024x1024 px
+      Position: x=0, y=0
+   Layer 2: 'Change here Print' (LayerKind.SMARTOBJECT)
+      Visible: false, Opacity: 100%
+      Size: 1024x1024 px
+      Position: x=0, y=0
+   Layer 3: 'Grupo 2' (undefined)
+      Visible: true, Opacity: 100%
+🔍 === END PARENT ANALYSIS ===
+
+🔍 === DEEP SMART OBJECT ANALYSIS: Counter PSD ===
+📂 Smart Object: Change here Print
+📊 Smart Object Type: EMBEDDED
+📂 === INSIDE SMART OBJECT ===
+📊 Canvas: 1024x1024 px
+📊 Color Mode: DocumentMode.RGB
+📊 Resolution: 72
+📊 Layer Count: 2
+   SO Layer 1: 'Anthro Decoroses RED_' (LayerKind.SMARTOBJECT)
+      Visible: true, Opacity: 100%
+      Blend Mode: BlendMode.NORMAL
+      Size: 1024x1024 px
+      Position: x=0, y=0
+   SO Layer 2: 'lilliapainted-paper-412591' (LayerKind.SMARTOBJECT)
+      Visible: true, Opacity: 100%
+      Blend Mode: BlendMode.NORMAL
+      Size: 1024x1024 px
+      Position: x=0, y=0
+   Background Layer: Could not determine
+🔍 === END SMART OBJECT ANALYSIS ===
+
+🔍 === PARENT PSD STRUCTURE: 1-Roll PSD (Working) ===
+📊 Canvas: 1024x1024 px
+📊 Total Layers: 3
+   Layer 1: 'Aspen-4 (1) copia' (LayerKind.SMARTOBJECT)
+      Visible: false, Opacity: 100%
+      Size: 1024x1024 px
+      Position: x=0, y=0
+   Layer 2: 'Print' (LayerKind.SMARTOBJECT)
+      Visible: false, Opacity: 100%
+      Size: 1024x1024 px
+      Position: x=0, y=0
+   Layer 3: 'Grupo 3' (undefined)
+      Visible: true, Opacity: 100%
+🔍 === END PARENT ANALYSIS ===
+
+🔍 === DEEP SMART OBJECT ANALYSIS: 1-Roll PSD (Working) ===
+📂 Smart Object: Print
+📊 Smart Object Type: EMBEDDED
+📂 === INSIDE SMART OBJECT ===
+📊 Canvas: 1024x1024 px
+📊 Color Mode: DocumentMode.RGB
+📊 Resolution: 72
+📊 Layer Count: 1
+   SO Layer 1: 'PaintedDesert' (LayerKind.SMARTOBJECT)
+      Visible: true, Opacity: 100%
+      Blend Mode: BlendMode.NORMAL
+      Size: 1024x1024 px
+      Position: x=0, y=0
+   Background Layer: Could not determine
+🔍 === END SMART OBJECT ANALYSIS ===
+
+=== COMPARISON COMPLETE ===
+⏰ Analysis completed at: Tue Aug 05 2025 13:32:18 GMT-0500

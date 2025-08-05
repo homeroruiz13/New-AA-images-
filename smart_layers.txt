@@ -1,0 +1,126 @@
+=== SMART OBJECT LAYER REPORT FOR ALL PSDs ===
+
+
+=== PSD: AA-Product-Image-1-Roll-FINAL.psd ===
+- Aspen-4 (1) copia [SMART OBJECT]
+- Print [SMART OBJECT]
+- Grupo 3
+  - Grupo 2
+    - Print copia 6 [SMART OBJECT]
+    - Print copia 6 [SMART OBJECT]
+    - Print copia 6 [SMART OBJECT]
+    - Print copia 5 [SMART OBJECT]
+    - Print copia 4 [SMART OBJECT]
+    - Print copia 3 [SMART OBJECT]
+  - Capa 1
+  - Grupo 1
+    - Print copia 2 [SMART OBJECT]
+    - Print copia [SMART OBJECT]
+  - Capa 5
+  - Capa 6 copia
+  - Capa 6
+  - Capa 4
+  - Brillo/contraste 1
+  - Relleno generativo 2
+=== End of Layer List for AA-Product-Image-1-Roll-FINAL.psd ===
+
+
+=== PSD: AA-Product-Image-Counter-FINAL.psd ===
+- Aspen-3 Size Guide [SMART OBJECT]
+- Change here Print [SMART OBJECT]
+- Grupo 2
+  - shado
+  - High
+  - Grupo 1
+    - Print copia 5 [SMART OBJECT]
+    - Print copia 5 [SMART OBJECT]
+    - Print copia 5 [SMART OBJECT]
+    - Print copia 4 [SMART OBJECT]
+    - Print copia 4 [SMART OBJECT]
+    - Print copia 4 [SMART OBJECT]
+    - Print copia 3 [SMART OBJECT]
+    - Print copia 2 [SMART OBJECT]
+    - Print copia [SMART OBJECT]
+  - Brillo/contraste 1
+  - Capa 5 copia
+  - Capa 5
+  - Relleno generativo 2
+=== End of Layer List for AA-Product-Image-Counter-FINAL.psd ===
+
+
+=== PSD: AA-Product-Image-Woman-FINAL.psd ===
+- Change here [SMART OBJECT]
+- Grupo 4
+  - Brillo/contraste 1
+  - Capa 4
+  - Brillo/contraste 2
+  - Capa 6
+  - Capa 5
+  - Capa 4 copia
+  - Grupo 3
+    - Grupo 1 copia
+      - Print copia 4 [SMART OBJECT]
+      - Print copia 4 [SMART OBJECT]
+      - Print copia 4 [SMART OBJECT]
+      - Print copia 3 [SMART OBJECT]
+      - Print copia 2 [SMART OBJECT]
+      - Print copia [SMART OBJECT]
+    - Grupo 1
+      - Print copia 4 [SMART OBJECT]
+      - Print copia 4 [SMART OBJECT]
+      - Print copia 4 [SMART OBJECT]
+      - Print copia 3 [SMART OBJECT]
+      - Print copia 2 [SMART OBJECT]
+      - Print copia [SMART OBJECT]
+  - Grupo 3
+    - Grupo 2
+      - Print copia 5 [SMART OBJECT]
+      - Print copia 5 [SMART OBJECT]
+      - Print copia 5 [SMART OBJECT]
+      - Print copia 5 [SMART OBJECT]
+      - Print copia 5 [SMART OBJECT]
+      - Print copia 5 [SMART OBJECT]
+    - Grupo 1
+      - Print copia 4 [SMART OBJECT]
+      - Print copia 4 [SMART OBJECT]
+      - Print copia 4 [SMART OBJECT]
+      - Print copia 3 [SMART OBJECT]
+      - Print copia 2 [SMART OBJECT]
+      - Print copia [SMART OBJECT]
+  - Relleno generativo
+=== End of Layer List for AA-Product-Image-Woman-FINAL.psd ===
+
+
+=== PSD: AA-Product-Image-4-Rolls-FINAL.psd ===
+- Change print here [SMART OBJECT]
+- Grupo 2
+  - Grupo 1 copia 3
+    - print copia 19 [SMART OBJECT]
+    - print copia 18 [SMART OBJECT]
+    - print copia 17 [SMART OBJECT]
+    - print copia 16 [SMART OBJECT]
+    - print copia 15 [SMART OBJECT]
+  - Grupo 1 copia 2
+    - print copia 14 [SMART OBJECT]
+    - print copia 13 [SMART OBJECT]
+    - print copia 12 [SMART OBJECT]
+    - print copia 11 [SMART OBJECT]
+    - print copia 10 [SMART OBJECT]
+  - Grupo 1 copia
+    - print copia 9 [SMART OBJECT]
+    - print copia 8 [SMART OBJECT]
+    - print copia 7 [SMART OBJECT]
+    - print copia 6 [SMART OBJECT]
+    - print copia 5 [SMART OBJECT]
+  - Grupo 1
+    - print copia 4 [SMART OBJECT]
+    - print copia 3 [SMART OBJECT]
+    - print copia 3 [SMART OBJECT]
+    - print copia 2 [SMART OBJECT]
+    - print copia [SMART OBJECT]
+  - Brillo/contraste 1
+  - Relleno generativo
+  - Capa 1
+=== End of Layer List for AA-Product-Image-4-Rolls-FINAL.psd ===
+
+=== END OF REPORT ===

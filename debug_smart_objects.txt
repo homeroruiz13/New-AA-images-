@@ -1,0 +1,99 @@
+=== SMART OBJECT DEBUG ANALYSIS ===
+⏰ Analysis started at: Tue Aug 05 2025 13:20:11 GMT-0500
+
+🎯 === DEBUGGING PSD: /c/Users/plome/testing%20AA/AA-Product-Image-1-Roll-FINAL.psd ===
+✅ Opened: AA-Product-Image-1-Roll-FINAL.psd
+📊 Main Canvas: 1024x1024 px
+📊 Main Layer Count: 3
+🎯 Found 1 target smart object(s): Print
+🔍 === ANALYZING SMART OBJECT in AA-Product-Image-1-Roll-FINAL.psd ===
+📂 Smart Object Name: Print
+📂 Smart Object Kind: LayerKind.SMARTOBJECT
+📊 Smart Object Type: EMBEDDED
+📏 Smart Object Size: 1024x1024 px
+📍 Smart Object Position: x=0, y=0
+📂 === INSIDE SMART OBJECT ===
+📊 Internal Canvas Size: 1024x1024 px
+📊 Internal Layer Count: 1
+📊 Internal Color Mode: DocumentMode.RGB
+📊 Internal Resolution: 72
+   Layer 1: 'PaintedDesert' (LayerKind.SMARTOBJECT) - Visible: true
+📁 Total Groups: 0
+🔒 Smart object analysis complete
+🔍 === END ANALYSIS ===
+
+🔒 Closed: AA-Product-Image-1-Roll-FINAL.psd
+
+🎯 === DEBUGGING PSD: /c/Users/plome/testing%20AA/AA-Product-Image-Counter-FINAL.psd ===
+✅ Opened: AA-Product-Image-Counter-FINAL.psd
+📊 Main Canvas: 1024x1024 px
+📊 Main Layer Count: 3
+🎯 Found 1 target smart object(s): Change here Print
+🔍 === ANALYZING SMART OBJECT in AA-Product-Image-Counter-FINAL.psd ===
+📂 Smart Object Name: Change here Print
+📂 Smart Object Kind: LayerKind.SMARTOBJECT
+📊 Smart Object Type: EMBEDDED
+📏 Smart Object Size: 1024x1024 px
+📍 Smart Object Position: x=0, y=0
+📂 === INSIDE SMART OBJECT ===
+📊 Internal Canvas Size: 1024x1024 px
+📊 Internal Layer Count: 2
+📊 Internal Color Mode: DocumentMode.RGB
+📊 Internal Resolution: 72
+   Layer 1: 'Anthro Decoroses RED_' (LayerKind.SMARTOBJECT) - Visible: true
+   Layer 2: 'lilliapainted-paper-412591' (LayerKind.SMARTOBJECT) - Visible: true
+📁 Total Groups: 0
+🔒 Smart object analysis complete
+🔍 === END ANALYSIS ===
+
+🔒 Closed: AA-Product-Image-Counter-FINAL.psd
+
+🎯 === DEBUGGING PSD: /c/Users/plome/testing%20AA/AA-Product-Image-Woman-FINAL.psd ===
+✅ Opened: AA-Product-Image-Woman-FINAL.psd
+📊 Main Canvas: 1024x1024 px
+📊 Main Layer Count: 2
+🎯 Found 1 target smart object(s): Change here
+🔍 === ANALYZING SMART OBJECT in AA-Product-Image-Woman-FINAL.psd ===
+📂 Smart Object Name: Change here
+📂 Smart Object Kind: LayerKind.SMARTOBJECT
+📊 Smart Object Type: EMBEDDED
+📏 Smart Object Size: 252x252 px
+📍 Smart Object Position: x=641, y=750
+📂 === INSIDE SMART OBJECT ===
+📊 Internal Canvas Size: 1024x1024 px
+📊 Internal Layer Count: 1
+📊 Internal Color Mode: DocumentMode.RGB
+📊 Internal Resolution: 72
+   Layer 1: 'Capa 5' (LayerKind.NORMAL) - Visible: true
+      Size: 1024x1024 px
+📁 Total Groups: 0
+🔒 Smart object analysis complete
+🔍 === END ANALYSIS ===
+
+🔒 Closed: AA-Product-Image-Woman-FINAL.psd
+
+🎯 === DEBUGGING PSD: /c/Users/plome/testing%20AA/AA-Product-Image-4-Rolls-FINAL.psd ===
+✅ Opened: AA-Product-Image-4-Rolls-FINAL.psd
+📊 Main Canvas: 2924x2924 px
+📊 Main Layer Count: 2
+🎯 Found 1 target smart object(s): Change print here
+🔍 === ANALYZING SMART OBJECT in AA-Product-Image-4-Rolls-FINAL.psd ===
+📂 Smart Object Name: Change print here
+📂 Smart Object Kind: LayerKind.SMARTOBJECT
+📊 Smart Object Type: EMBEDDED
+📏 Smart Object Size: 1024x1024 px
+📍 Smart Object Position: x=950, y=950
+📂 === INSIDE SMART OBJECT ===
+📊 Internal Canvas Size: 1024x1024 px
+📊 Internal Layer Count: 1
+📊 Internal Color Mode: DocumentMode.RGB
+📊 Internal Resolution: 72
+   Layer 1: 'kd crest' (LayerKind.SMARTOBJECT) - Visible: true
+📁 Total Groups: 0
+🔒 Smart object analysis complete
+🔍 === END ANALYSIS ===
+
+🔒 Closed: AA-Product-Image-4-Rolls-FINAL.psd
+
+=== DEBUG ANALYSIS COMPLETE ===
+⏰ Analysis completed at: Tue Aug 05 2025 13:20:20 GMT-0500
